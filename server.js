@@ -37,8 +37,8 @@ const hits=new Map();setInterval(()=>{const t=Date.now();for(const [ip,a] of hit
 
 // ---------- SMS OTP (ใช้ fetch ในตัว Node ยิงไปผู้ให้บริการ SMS ของคุณเอง — ตั้งค่า SMS_API_URL/SMS_API_KEY) ----------
 // ThaiBulkSMS OTP: provider generates, sends, and verifies the PIN.
-const TBS_KEY=process.env.THAIBULKSMS_OTP_KEY;
-const TBS_SECRET=process.env.THAIBULKSMS_OTP_SECRET;
+const TBS_KEY=process.env.cvys6P3ZFPAUL0QGFeQ7UwbIEyI1uV;
+const TBS_SECRET=process.env.1omathMLmJHuE_clUjti7q_LzJ8pQ_;
 if(Boolean(TBS_KEY)!==Boolean(TBS_SECRET)) throw new Error('Set both THAIBULKSMS_OTP_KEY and THAIBULKSMS_OTP_SECRET');
 const TBS_ENABLED=Boolean(TBS_KEY&&TBS_SECRET);
 if(PROD&&!TBS_ENABLED) throw new Error('Production requires THAIBULKSMS_OTP_KEY and THAIBULKSMS_OTP_SECRET');
